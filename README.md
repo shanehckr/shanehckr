@@ -1,41 +1,69 @@
-<h1 align="center">Hi 👋, I'm Shane</h1>
-<h3 align="center">Computer Science Student | Backend Developer</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/shane-dela-paz-ab6519348" target="blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101D35,50:0A66C2,100:22D3EE&height=250&section=header&text=SHANE%20KEARL%20DELA%20PAZ&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=%F0%9F%91%8B%20HI%20THERE%2C%20I%27M&descSize=18&descAlignY=19&animation=fadeIn" alt="Hi there, I'm Shane Kearl Dela Paz"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=22A6F2&center=true&vCenter=true&width=600&lines=AI+%26+BACKEND+DEVELOPER" alt="AI & Backend Developer"/>
+
+<br/>
+
+<a href="https://linkedin.com/in/shane-dela-paz-ab6519348">
+  <img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+</div>
 
 ---
 
-### 🧰 Languages and Tools
+## About
 
-#### 💻 Backend & Databases (Core Focus)
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="spring boot" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="fastapi" width="40" height="40"/>
+I focus on building **intelligent applications, backend systems, and software solutions** that address practical problems.
+
+My development interests center on AI engineering, LLM integration, AI agent development, and backend architecture. I enjoy working with AI models and APIs, implementing application logic, designing database interactions, and debugging complex problems.
+
+I value understanding how systems work under the hood—from processing data and handling application logic to integrating services and building functional software.
+
+## Areas of Interest
+
+- **AI Engineering** — LLMs, AI agents, agentic AI, and intelligent application development.
+- **Backend Development** — REST APIs, server-side programming, authentication, authorization, and business logic.
+- **Software Engineering** — Application architecture, system design, debugging, testing, and problem-solving.
+- **Database Engineering** — Relational database design, SQL, query optimization, and data management.
+- **Cybersecurity & Networking** — Network fundamentals, system security, and security-oriented problem-solving.
+
+## Languages & Technologies
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cs,cpp,js,php,dart" alt="Python, Java, C#, C++, JavaScript, PHP, Dart" />
 </p>
 
-#### 🌐 Frontend & UI/UX
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="vite" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
+**AI & Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,dotnet,nodejs,spring" alt="FastAPI, .NET, Node.js, Spring" />
 </p>
 
-#### 🔧 Tools & Deployment
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="arduino" width="40" height="40"/>
+<p>
+  <img src="https://img.shields.io/badge/Google%20Gemini%20API-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
+  <img src="https://img.shields.io/badge/AI%20Agent%20Development-20232A?style=flat" alt="AI Agent Development" />
+  <img src="https://img.shields.io/badge/LLM%20Integration-20232A?style=flat" alt="LLM Integration" />
+</p>
+
+**Frontend & Application Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,flutter,bootstrap,tailwind" alt="HTML, CSS, React, Next.js, Vite, Flutter, Bootstrap, Tailwind CSS" />
+</p>
+
+**Databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL and SQLite" />
+</p>
+
+**Development Tools & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,arduino" alt="Git, GitHub, VS Code, Figma, Vercel, Arduino" />
 </p>
